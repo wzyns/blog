@@ -6,12 +6,12 @@ import path from "node:path";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const compat = new FlatCompat({
-  baseDirectory: __dirname
+  baseDirectory: __dirname,
 });
 
 const eslintConfig = defineConfig([
   ...compat.extends("next/core-web-vitals", "next/typescript"),
-  globalIgnores([".next/**", "out/**", "dist/**", "next-env.d.ts"])
+  globalIgnores([".next/**", "out/**", "dist/**", "next-env.d.ts"]),
 ]);
 
 export default eslintConfig;

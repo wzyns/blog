@@ -132,7 +132,14 @@ June 3, 2026
 권장 폰트 스택은 다음과 같다.
 
 ```css
-font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+font-family:
+  "Pretendard",
+  -apple-system,
+  BlinkMacSystemFont,
+  "Segoe UI",
+  "Noto Sans KR",
+  "Apple SD Gothic Neo",
+  sans-serif;
 ```
 
 코드 블록과 인라인 코드는 다음 폰트 스택을 사용한다.

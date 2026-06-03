@@ -16,7 +16,9 @@ export default function Home() {
           {posts.map((post) => (
             <li className="post-list-item" key={post.slug}>
               <article>
-                <time dateTime={post.createdAt}>{formatPostDate(post.createdAt)}</time>
+                <time dateTime={post.createdAt}>
+                  {formatPostDate(post.createdAt)}
+                </time>
                 <h2>
                   <Link href={`/posts/${post.slug}`}>{post.title}</Link>
                 </h2>

@@ -6,7 +6,7 @@ const POSTS_DIRECTORY = path.join(
   process.cwd(),
   "outstatic",
   "content",
-  "posts"
+  "posts",
 );
 const MARKDOWN_EXTENSION = ".md";
 const EXCERPT_MAX_LENGTH = 180;
@@ -15,7 +15,7 @@ const dateFormatter = new Intl.DateTimeFormat("en-US", {
   year: "numeric",
   month: "long",
   day: "numeric",
-  timeZone: "UTC"
+  timeZone: "UTC",
 });
 
 export type Post = {
@@ -55,7 +55,9 @@ function getAllPosts(): Post[] {
 
   return fs
     .readdirSync(POSTS_DIRECTORY, { withFileTypes: true })
-    .filter((entry) => entry.isFile() && entry.name.endsWith(MARKDOWN_EXTENSION))
+    .filter(
+      (entry) => entry.isFile() && entry.name.endsWith(MARKDOWN_EXTENSION),
+    )
     .map((entry) => readPost(entry.name));
 }
 
@@ -72,14 +74,14 @@ function readPost(fileName: string): Post {
     modifiedAt: readDateField(data, "modifiedAt", slug),
     isDraft: readBooleanField(data, "isDraft", slug),
     content,
-    excerpt: createExcerpt(content)
+    excerpt: createExcerpt(content),
   };
 }
 
 function readStringField(
   data: Record<string, unknown>,
   key: FrontmatterKey,
-  slug: string
+  slug: string,
 ): string {
   const value = data[key];
 
@@ -93,7 +95,7 @@ function readStringField(
 function readDateField(
   data: Record<string, unknown>,
   key: FrontmatterKey,
-  slug: string
+  slug: string,
 ): string {
   const value = data[key];
   const dateValue = value instanceof Date ? value.toISOString() : value;
@@ -108,7 +110,7 @@ function readDateField(
 function readBooleanField(
   data: Record<string, unknown>,
   key: FrontmatterKey,
-  slug: string
+  slug: string,
 ): boolean {
   const value = data[key];
 

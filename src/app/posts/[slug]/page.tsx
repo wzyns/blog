@@ -4,7 +4,7 @@ import remarkGfm from "remark-gfm";
 import {
   formatPostDate,
   getPostBySlug,
-  getPublishedPostSlugs
+  getPublishedPostSlugs,
 } from "@/lib/posts";
 
 type PostPageProps = {
@@ -31,12 +31,16 @@ export default async function PostPage({ params }: PostPageProps) {
     <main className="post-shell">
       <article>
         <header className="post-header">
-          <time dateTime={post.createdAt}>{formatPostDate(post.createdAt)}</time>
+          <time dateTime={post.createdAt}>
+            {formatPostDate(post.createdAt)}
+          </time>
           <h1>{post.title}</h1>
         </header>
 
         <div className="post-content">
-          <ReactMarkdown remarkPlugins={[remarkGfm]}>{post.content}</ReactMarkdown>
+          <ReactMarkdown remarkPlugins={[remarkGfm]}>
+            {post.content}
+          </ReactMarkdown>
         </div>
       </article>
     </main>

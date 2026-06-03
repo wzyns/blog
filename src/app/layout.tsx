@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: "A personal technical blog"
+  description: "A personal technical blog",
 };
 
 type RootLayoutProps = Readonly<{

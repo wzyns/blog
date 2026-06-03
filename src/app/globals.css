@@ -83,12 +83,7 @@ select {
 .post-header h1 {
   margin: 0;
   color: #242424;
-  font-family:
-    Georgia,
-    Cambria,
-    "Times New Roman",
-    Times,
-    serif;
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
   font-size: 48px;
   font-weight: 400;
   line-height: 1.12;
@@ -121,12 +116,7 @@ select {
 .post-list-item h2 {
   margin: 0 0 8px;
   color: #242424;
-  font-family:
-    Georgia,
-    Cambria,
-    "Times New Roman",
-    Times,
-    serif;
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
   font-size: 28px;
   font-weight: 400;
   line-height: 1.22;
@@ -191,12 +181,7 @@ select {
 }
 
 .post-content p {
-  font-family:
-    Georgia,
-    Cambria,
-    "Times New Roman",
-    Times,
-    serif;
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
   font-size: 21px;
   line-height: 1.75;
 }
