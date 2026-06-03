@@ -10,18 +10,20 @@
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
-    "next": "^16.2.7",
+    "next": "^15.5.19",
+    "outstatic": "^2.1.11",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-markdown": "^10.1.0",
     "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3.3.5",
     "@types/node": "^25.9.1",
     "@types/react": "^19.2.16",
     "@types/react-dom": "^19.2.3",
     "eslint": "^9.39.4",
-    "eslint-config-next": "^16.2.7",
-    "typescript": "^6.0.3"
+    "eslint-config-next": "^15.5.19",
+    "typescript": "^5.9.3"
   }
 }
