@@ -2,7 +2,12 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 
-const CONTENTS_DIRECTORY = path.join(process.cwd(), "contents");
+const POSTS_DIRECTORY = path.join(
+  process.cwd(),
+  "outstatic",
+  "content",
+  "posts"
+);
 const MARKDOWN_EXTENSION = ".md";
 const EXCERPT_MAX_LENGTH = 180;
 
@@ -44,19 +49,19 @@ export function formatPostDate(value: string): string {
 }
 
 function getAllPosts(): Post[] {
-  if (!fs.existsSync(CONTENTS_DIRECTORY)) {
+  if (!fs.existsSync(POSTS_DIRECTORY)) {
     return [];
   }
 
   return fs
-    .readdirSync(CONTENTS_DIRECTORY, { withFileTypes: true })
+    .readdirSync(POSTS_DIRECTORY, { withFileTypes: true })
     .filter((entry) => entry.isFile() && entry.name.endsWith(MARKDOWN_EXTENSION))
     .map((entry) => readPost(entry.name));
 }
 
 function readPost(fileName: string): Post {
   const slug = fileName.slice(0, -MARKDOWN_EXTENSION.length);
-  const filePath = path.join(CONTENTS_DIRECTORY, fileName);
+  const filePath = path.join(POSTS_DIRECTORY, fileName);
   const source = fs.readFileSync(filePath, "utf8");
   const { data, content } = matter(source);
 

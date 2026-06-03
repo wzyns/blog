@@ -1,0 +1,27 @@
+{
+  "title": "posts",
+  "type": "object",
+  "properties": {
+    "createdAt": {
+      "required": true,
+      "description": "Post creation date",
+      "fieldType": "Date",
+      "dataType": "date",
+      "title": "createdAt"
+    },
+    "modifiedAt": {
+      "required": true,
+      "description": "Post modification date",
+      "fieldType": "Date",
+      "dataType": "date",
+      "title": "modifiedAt"
+    },
+    "isDraft": {
+      "required": true,
+      "description": "Exclude this post from static builds",
+      "fieldType": "Boolean",
+      "dataType": "boolean",
+      "title": "isDraft"
+    }
+  }
+}

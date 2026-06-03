@@ -53,13 +53,15 @@ URL: `/posts/{slug}`
 
 ### 파일 위치
 
-포스트 파일은 프로젝트 루트의 `contents/` 디렉터리에 저장한다.
+포스트 파일은 Outstatic 기본 콘텐츠 경로의 `posts` 컬렉션에 저장한다.
 
 파일 구조 예시는 다음과 같다.
 
 ```text
-contents/
-  hello-world.md
+outstatic/
+  content/
+    posts/
+      hello-world.md
 ```
 
 ### Slug
@@ -69,7 +71,7 @@ contents/
 예시는 다음과 같다.
 
 ```text
-contents/hello-world.md -> hello-world
+outstatic/content/posts/hello-world.md -> hello-world
 ```
 
 ### 이미지
