@@ -1,6 +1,7 @@
 :root {
   color: #242424;
   background: #ffffff;
+  color-scheme: light;
   font-family:
     "Pretendard",
     -apple-system,
@@ -24,9 +25,296 @@ body {
   margin: 0;
   background: #ffffff;
   color: #242424;
+  font-size: 18px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 a {
   color: inherit;
   text-decoration: none;
+}
+
+a:hover {
+  color: #1a8917;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: #d9f2d7;
+}
+
+.site-shell,
+.post-shell {
+  width: min(100% - 48px, 720px);
+  margin: 0 auto;
+}
+
+.site-shell {
+  padding: 72px 0 96px;
+}
+
+.post-shell {
+  padding: 80px 0 104px;
+}
+
+.site-header {
+  padding-bottom: 32px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.site-kicker {
+  margin: 0 0 8px;
+  color: #6b6b6b;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.site-header h1,
+.post-header h1 {
+  margin: 0;
+  color: #242424;
+  font-family:
+    Georgia,
+    Cambria,
+    "Times New Roman",
+    Times,
+    serif;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: 0;
+}
+
+.post-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.post-list-item {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.post-list-item article {
+  padding: 28px 0;
+}
+
+.post-list-item time,
+.post-header time {
+  display: block;
+  margin-bottom: 8px;
+  color: #6b6b6b;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.post-list-item h2 {
+  margin: 0 0 8px;
+  color: #242424;
+  font-family:
+    Georgia,
+    Cambria,
+    "Times New Roman",
+    Times,
+    serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.22;
+  letter-spacing: 0;
+}
+
+.post-list-item p,
+.empty-message {
+  margin: 0;
+  color: #6b6b6b;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.post-header {
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.post-content {
+  color: #242424;
+}
+
+.post-content > *:first-child {
+  margin-top: 0;
+}
+
+.post-content > *:last-child {
+  margin-bottom: 0;
+}
+
+.post-content h2,
+.post-content h3,
+.post-content h4 {
+  margin: 2em 0 0.65em;
+  color: #242424;
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: 0;
+}
+
+.post-content h2 {
+  font-size: 28px;
+}
+
+.post-content h3 {
+  font-size: 23px;
+}
+
+.post-content h4 {
+  font-size: 19px;
+}
+
+.post-content p,
+.post-content ul,
+.post-content ol,
+.post-content blockquote,
+.post-content pre,
+.post-content table {
+  margin: 0 0 1.35em;
+}
+
+.post-content p {
+  font-family:
+    Georgia,
+    Cambria,
+    "Times New Roman",
+    Times,
+    serif;
+  font-size: 21px;
+  line-height: 1.75;
+}
+
+.post-content ul,
+.post-content ol {
+  padding-left: 1.4em;
+}
+
+.post-content li {
+  margin-bottom: 0.45em;
+}
+
+.post-content a {
+  color: #1a8917;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.post-content blockquote {
+  padding-left: 20px;
+  margin-left: 0;
+  color: #555555;
+  border-left: 3px solid #d6d6d6;
+}
+
+.post-content code {
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: #f4f4f4;
+  color: #242424;
+  font-family: Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 0.85em;
+}
+
+.post-content pre {
+  overflow-x: auto;
+  padding: 18px;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  background: #f8f8f8;
+}
+
+.post-content pre code {
+  padding: 0;
+  background: transparent;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.post-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 2em auto;
+}
+
+.post-content table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.post-content th,
+.post-content td {
+  padding: 10px 12px;
+  border: 1px solid #e6e6e6;
+}
+
+.post-content th {
+  font-weight: 700;
+  background: #f8f8f8;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+  }
+
+  .site-shell,
+  .post-shell {
+    width: min(100% - 32px, 720px);
+  }
+
+  .site-shell {
+    padding: 48px 0 72px;
+  }
+
+  .post-shell {
+    padding: 56px 0 80px;
+  }
+
+  .site-header h1,
+  .post-header h1 {
+    font-size: 40px;
+  }
+
+  .post-list-item article {
+    padding: 24px 0;
+  }
+
+  .post-list-item h2 {
+    font-size: 25px;
+  }
+
+  .post-content p {
+    font-size: 19px;
+    line-height: 1.7;
+  }
+
+  .post-content h2 {
+    font-size: 25px;
+  }
+
+  .post-content h3 {
+    font-size: 21px;
+  }
 }
