@@ -17,7 +17,9 @@ export default function Home() {
                 <h2>
                   <Link href={`/posts/${post.slug}`}>{post.title}</Link>
                 </h2>
-                <p>{post.excerpt}</p>
+                <p>
+                  <Link href={`/posts/${post.slug}`}>{post.excerpt}</Link>
+                </p>
               </article>
             </li>
           ))}
