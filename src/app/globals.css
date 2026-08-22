@@ -131,7 +131,7 @@ select {
   margin: 0;
   color: #242424;
   font-family: var(--font-sans);
-  font-size: 40px;
+  font-size: 32px;
   font-weight: 700;
   line-height: 1.12;
   letter-spacing: 0;
@@ -339,7 +339,7 @@ select {
 
   .site-header h1,
   .post-header h1 {
-    font-size: 34px;
+    font-size: 28px;
   }
 
   .post-list-item article {
