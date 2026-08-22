@@ -50,6 +50,8 @@ select {
 .gnb {
   width: 100%;
   border-bottom: 1px solid #e6e6e6;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 .gnb-inner {
@@ -100,6 +102,8 @@ select {
 
 .site-footer {
   width: 100%;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 .site-footer-inner {
