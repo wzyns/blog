@@ -53,6 +53,9 @@ select {
 }
 
 .gnb-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
   width: min(100% - 48px, 720px);
   margin: 0 auto;
   padding: 20px 0;
@@ -64,6 +67,35 @@ select {
   font-size: 16px;
   font-weight: 700;
   line-height: 1.4;
+}
+
+.gnb-github {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: #000000;
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+
+.gnb-github:hover {
+  color: #000000;
+  background: #f2f2f2;
+}
+
+.gnb-github:focus-visible {
+  outline: 2px solid #242424;
+  outline-offset: 2px;
+}
+
+.gnb-github svg {
+  display: block;
+  fill: currentColor;
 }
 
 .site-shell,
