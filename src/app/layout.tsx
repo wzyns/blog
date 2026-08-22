@@ -22,7 +22,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
         <header className="gnb">
           <div className="gnb-inner">
             <Link className="gnb-identity" href="/">
-              @wzyns
+              wzyns
             </Link>
             <a
               className="gnb-github"
