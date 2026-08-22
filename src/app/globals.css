@@ -98,6 +98,23 @@ select {
   fill: currentColor;
 }
 
+.site-footer {
+  width: 100%;
+}
+
+.site-footer-inner {
+  width: min(100% - 48px, 720px);
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+.site-footer p {
+  margin: 0;
+  color: #8a8a8a;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
 .site-shell,
 .post-shell {
   width: min(100% - 48px, 720px);
@@ -323,7 +340,8 @@ select {
 
   .site-shell,
   .post-shell,
-  .gnb-inner {
+  .gnb-inner,
+  .site-footer-inner {
     width: min(100% - 32px, 720px);
   }
 

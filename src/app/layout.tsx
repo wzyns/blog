@@ -43,6 +43,11 @@ export default function RootLayout({ children }: RootLayoutProps) {
           </div>
         </header>
         {children}
+        <footer className="site-footer">
+          <div className="site-footer-inner">
+            <p>© {new Date().getFullYear()} wzyns. All rights reserved.</p>
+          </div>
+        </footer>
       </body>
     </html>
   );
