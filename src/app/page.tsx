@@ -6,11 +6,6 @@ export default function Home() {
 
   return (
     <main className="site-shell">
-      <header className="site-header">
-        <p className="site-kicker">Technical Blog</p>
-        <h1>Blog</h1>
-      </header>
-
       {posts.length > 0 ? (
         <ol className="post-list">
           {posts.map((post) => (
