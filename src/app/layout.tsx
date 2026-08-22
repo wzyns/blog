@@ -7,7 +7,10 @@ import "@fontsource/pretendard/700.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Blog",
+  title: {
+    default: "wzyns",
+    template: "%s — wzyns",
+  },
   description: "A personal technical blog",
 };
 
