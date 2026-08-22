@@ -12,6 +12,7 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
+    "@fontsource/pretendard": "^5.3.0",
     "gray-matter": "^4.0.3",
     "next": "^15.5.19",
     "outstatic": "^2.1.11",
