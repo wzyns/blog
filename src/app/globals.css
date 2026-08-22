@@ -191,9 +191,7 @@ select {
 }
 
 .post-header {
-  padding-bottom: 32px;
   margin-bottom: 32px;
-  border-bottom: 1px solid #e6e6e6;
 }
 
 .post-content {
